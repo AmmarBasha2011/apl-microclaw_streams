@@ -1,0 +1,20 @@
+{
+  "name": "microclaw_streams",
+  "package": "microclaw-streams",
+  "version": "1.0.0",
+  "title": "مكتبة microclaw_streams للغة APL",
+  "description": "مكتبة microclaw_streams للغة APL. كلمات عربية للغة APL تلف حزمة microclaw_streams.",
+  "entry": "microclaw_streams_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "microclaw-streams"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "microclaw_streams"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-microclaw_streams"
+}
